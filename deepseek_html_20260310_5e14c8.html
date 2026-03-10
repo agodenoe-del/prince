@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plateforme de Prière</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🕋 Plateforme de Prière</h1>
+            <p id="date"></p>
+        </header>
+
+        <section class="location">
+            <label for="city">Ville :</label>
+            <input type="text" id="city" placeholder="Entrez une ville (ex: Paris)">
+            <button id="search-btn">Rechercher</button>
+            <button id="geo-btn">📍 Utiliser ma position</button>
+        </section>
+
+        <section class="prayer-times">
+            <h2>Horaires de prière</h2>
+            <div id="next-prayer" class="next-prayer"></div>
+            <div id="prayer-list"></div>
+        </section>
+
+        <section class="daily-prayers">
+            <h2>Mes prières du jour</h2>
+            <ul id="prayer-checklist">
+                <li><label><input type="checkbox" id="prayer-fajr"> Fajr (aube)</label></li>
+                <li><label><input type="checkbox" id="prayer-dhuhr"> Dhuhr (midi)</label></li>
+                <li><label><input type="checkbox" id="prayer-asr"> Asr (après-midi)</label></li>
+                <li><label><input type="checkbox" id="prayer-maghrib"> Maghrib (coucher du soleil)</label></li>
+                <li><label><input type="checkbox" id="prayer-isha"> Isha (nuit)</label></li>
+            </ul>
+            <button id="reset-checklist">Réinitialiser</button>
+        </section>
+
+        <footer>
+            <p>© 2025 - Application de prière - Données par Aladhan.com</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

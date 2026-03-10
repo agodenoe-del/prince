@@ -1,0 +1,205 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #e8e1d1, #d6cbb5);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+.container {
+    max-width: 600px;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(5px);
+    border-radius: 25px;
+    padding: 25px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    border: 1px solid rgba(255,255,255,0.5);
+}
+
+h1 {
+    color: #2c5f2d;
+    text-align: center;
+    margin-bottom: 5px;
+    font-size: 2rem;
+}
+
+#date {
+    text-align: center;
+    color: #5e6b5e;
+    margin-bottom: 25px;
+    font-style: italic;
+}
+
+.location {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+    justify-content: center;
+}
+
+.location label {
+    align-self: center;
+    font-weight: bold;
+    color: #3d5a3d;
+}
+
+.location input {
+    flex: 2;
+    min-width: 200px;
+    padding: 10px 15px;
+    border: 2px solid #b8a99a;
+    border-radius: 50px;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.3s;
+}
+
+.location input:focus {
+    border-color: #2c5f2d;
+}
+
+.location button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 50px;
+    background-color: #2c5f2d;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.location button:hover {
+    background-color: #1e401e;
+    transform: scale(1.02);
+}
+
+.location button#geo-btn {
+    background-color: #5e6b5e;
+}
+
+.location button#geo-btn:hover {
+    background-color: #3e4a3e;
+}
+
+.prayer-times {
+    background-color: #f0ebe1;
+    border-radius: 20px;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.prayer-times h2 {
+    color: #2c5f2d;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.next-prayer {
+    background-color: #d4e0d4;
+    padding: 12px;
+    border-radius: 50px;
+    text-align: center;
+    font-weight: bold;
+    color: #1e401e;
+    margin-bottom: 20px;
+}
+
+#prayer-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.prayer-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 15px;
+    background-color: white;
+    border-radius: 50px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    font-size: 1.1rem;
+}
+
+.prayer-name {
+    font-weight: 600;
+    color: #3d5a3d;
+}
+
+.prayer-time {
+    background-color: #2c5f2d;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 50px;
+    font-weight: 500;
+}
+
+.daily-prayers {
+    background-color: #f0ebe1;
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.daily-prayers h2 {
+    color: #2c5f2d;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+#prayer-checklist {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+#prayer-checklist li {
+    margin: 10px 0;
+    font-size: 1.1rem;
+}
+
+#prayer-checklist input[type="checkbox"] {
+    margin-right: 15px;
+    transform: scale(1.2);
+    accent-color: #2c5f2d;
+}
+
+#reset-checklist {
+    background-color: #b8a99a;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+    display: block;
+    margin: 0 auto;
+}
+
+#reset-checklist:hover {
+    background-color: #9e8b78;
+}
+
+footer {
+    text-align: center;
+    margin-top: 25px;
+    color: #7f8c7f;
+    font-size: 0.85rem;
+}
+
+@media (max-width: 480px) {
+    .container { padding: 15px; }
+    h1 { font-size: 1.6rem; }
+    .location input, .location button { width: 100%; }
+}
